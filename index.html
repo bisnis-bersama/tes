@@ -1,195 +1,51 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#123b35">
-  <meta name="description" content="Ruang Aspirasi DPD TESPOINT Majalengka — sampaikan kritik, saran, dan keluhan untuk perbaikan bersama.">
-  <title>Ruang Aspirasi | DPD TESPOINT Majalengka</title>
-  <style>
-    :root {
-      --green: #123b35; --green2: #1d6655; --mint: #eaf3ee;
-      --ink: #172b27; --muted: #65756f; --line: #dce6e0;
-      --paper: #f5f8f6; --gold: #d9b875; --white: #fff;
-    }
-    * { box-sizing: border-box; }
-    body { margin: 0; background: var(--paper); color: var(--ink);
-      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; line-height: 1.6; }
-    .hero { color: white; background: radial-gradient(circle at 85% 10%, #327766 0, transparent 32%),
-      linear-gradient(130deg, #0c2d28, #174c40); padding: 26px 20px 84px; }
-    .wrap { width: min(100% - 36px, 980px); margin: auto; }
-    .brand { display: flex; align-items: center; gap: 12px; }
-    .brand-logo { width: 58px; height: 58px; object-fit: contain; border-radius: 50%; background: #fff; padding: 2px; box-shadow: 0 3px 12px #0003; }
-    .brand-name { font-size: 14px; font-weight: 800; letter-spacing: .07em; }
-    .brand-sub { color: #c8ddd5; font-size: 10px; letter-spacing: .16em; }
-    .hero-copy { max-width: 680px; padding-top: 43px; }
-    .eyebrow { color: var(--gold); font-size: 11px; font-weight: 800; letter-spacing: .17em; text-transform: uppercase; }
-    h1 { font-size: clamp(34px, 6vw, 54px); line-height: 1.06; letter-spacing: -.04em; margin: 12px 0; }
-    .hero-copy p { color: #d9e8e2; font-size: 16px; max-width: 610px; margin: 0; }
-    main { width: min(100% - 36px, 980px); margin: -48px auto 56px; }
-    .grid { display: grid; grid-template-columns: minmax(0, 1fr) 285px; gap: 20px; align-items: start; }
-    .card { background: var(--white); border: 1px solid var(--line); border-radius: 20px;
-      box-shadow: 0 14px 38px #153d3010; }
-    .form-card { padding: clamp(20px, 4vw, 32px); }
-    .side-card { padding: 23px; }
-    h2 { font-size: 21px; margin: 0 0 5px; }
-    .intro { color: var(--muted); font-size: 13px; margin: 0 0 23px; }
-    label { display: block; font-size: 13px; font-weight: 750; margin: 17px 0 7px; }
-    input, select, textarea { display: block; width: 100%; border: 1px solid #ccd9d2; border-radius: 11px;
-      padding: 12px 13px; background: #fff; color: var(--ink); font: inherit; font-size: 14px; }
-    textarea { min-height: 142px; resize: vertical; }
-    input:focus, select:focus, textarea:focus { outline: 3px solid #1d66551c; border-color: var(--green2); }
-    .two { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
-    .hint { color: var(--muted); font-size: 11px; margin-top: 6px; }
-    .consent { display: flex; align-items: flex-start; gap: 10px; color: var(--muted); font-size: 12px; margin: 19px 0; }
-    .consent input { width: 16px; height: 16px; margin-top: 3px; flex: 0 0 auto; }
-    .consent label { margin: 0; font-weight: 500; }
-    button { width: 100%; border: 0; border-radius: 11px; padding: 14px 18px; background: var(--green);
-      color: white; font-size: 14px; font-weight: 800; cursor: pointer; }
-    button:hover { background: var(--green2); }
-    button:disabled { opacity: .55; cursor: not-allowed; }
-    .notice { background: #fff8e9; border: 1px solid #efdfb9; color: #70582d; border-radius: 12px;
-      padding: 12px 14px; font-size: 12px; margin-top: 15px; }
-    .status { display: none; margin-top: 14px; padding: 12px; border-radius: 10px; font-size: 13px; }
-    .status.error { display: block; background: #fff0ed; color: #8a3326; border: 1px solid #f0c9c1; }
-    .status.success { display: block; background: #eaf5ef; color: #17543f; border: 1px solid #c8e2d3; }
-    .side-card h3 { margin: 0 0 14px; font-size: 15px; }
-    .step { display: flex; gap: 11px; margin: 15px 0; }
-    .number { width: 27px; height: 27px; flex: 0 0 27px; border-radius: 50%; background: var(--mint);
-      color: var(--green); display: grid; place-items: center; font-weight: 900; font-size: 12px; }
-    .step b { display: block; font-size: 12px; }
-    .step p { margin: 2px 0 0; color: var(--muted); font-size: 11px; }
-    .privacy { border-top: 1px solid var(--line); padding-top: 16px; margin-top: 18px; }
-    .privacy b { font-size: 12px; }
-    .privacy p { color: var(--muted); font-size: 11px; margin: 5px 0 0; }
-    footer { text-align: center; color: #788780; font-size: 11px; padding: 0 18px 30px; }
-    footer strong { display: block; color: var(--green); letter-spacing: .1em; }
-    @media (max-width: 760px) { .grid { grid-template-columns: 1fr; } .two { grid-template-columns: 1fr; }
-      .side-card { order: 2; } .hero { padding-bottom: 76px; } }
-  </style>
-</head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#d71920">
+<meta name="description" content="Portal aspirasi DPD TESPOINT Majalengka. Bersama kita benahi organisasi dan bangun kemajuan.">
+<title>TESPOINT Majalengka | Ruang Aspirasi</title>
+<style>
+:root{--red:#d71920;--red-dark:#9f1018;--silver:#d9dde1;--silver2:#f3f4f5;--ink:#24282d;--muted:#687078;--white:#fff;--line:#e2e4e7}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#f7f7f8;color:var(--ink);font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:inherit;text-decoration:none}.container{width:min(1120px,calc(100% - 40px));margin:auto}
+header{position:sticky;top:0;z-index:10;background:#ffffffed;backdrop-filter:blur(12px);border-bottom:1px solid #e4e5e7}
+.nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:12px}.logo{width:54px;height:54px;object-fit:contain;border-radius:50%;background:white}
+.brand b{display:block;font-size:14px;letter-spacing:.07em}.brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:.13em}
+nav{display:flex;align-items:center;gap:25px;font-size:13px;font-weight:700}nav a:hover{color:var(--red)}
+.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--red);color:#fff;padding:12px 19px;border-radius:9px;font-size:13px;font-weight:800;box-shadow:0 6px 16px #d7192025}
+.nav-cta:hover,.btn:hover{background:var(--red-dark)}
+.hero{position:relative;overflow:hidden;background:linear-gradient(120deg,#171a1f 0%,#30343a 58%,#aeb3b9 100%);color:white;padding:76px 0 82px}
+.hero:after{content:"";position:absolute;width:520px;height:520px;border:1px solid #ffffff25;border-radius:50%;right:-90px;top:-190px;box-shadow:0 0 0 32px #ffffff08,0 0 0 72px #ffffff06}
+.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:35px;position:relative;z-index:1}
+.kicker{color:#ff7378;font-size:11px;letter-spacing:.2em;font-weight:900;text-transform:uppercase}
+h1{font-size:clamp(38px,6vw,68px);line-height:1.02;letter-spacing:-.045em;margin:15px 0 20px}.hero p{font-size:16px;color:#e0e2e5;max-width:610px;line-height:1.8}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:27px}.btn.secondary{background:transparent;border:1px solid #ffffff80;box-shadow:none}.btn.secondary:hover{background:#ffffff18}
+.logo-stage{display:flex;justify-content:center;align-items:center}.logo-stage img{width:min(100%,330px);filter:drop-shadow(0 18px 30px #0008)}
+.values{padding:58px 0}.section-head{text-align:center;max-width:680px;margin:0 auto 30px}.section-head span{color:var(--red);font-weight:900;font-size:11px;letter-spacing:.17em}.section-head h2{font-size:clamp(25px,4vw,36px);margin:8px 0}.section-head p{color:var(--muted);margin:0;line-height:1.7}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{background:white;border:1px solid var(--line);border-radius:15px;padding:24px;box-shadow:0 9px 26px #20252b08}.icon{width:42px;height:42px;display:grid;place-items:center;background:#fff0f0;color:var(--red);border-radius:12px;font-size:20px;font-weight:900}.card h3{font-size:16px;margin:16px 0 7px}.card p{font-size:13px;line-height:1.7;color:var(--muted);margin:0}
+.callout{background:linear-gradient(110deg,var(--red-dark),var(--red));color:white;border-radius:18px;padding:32px;display:flex;align-items:center;justify-content:space-between;gap:24px;margin-bottom:60px}.callout h2{font-size:25px;margin:0 0 6px}.callout p{margin:0;color:#ffe5e5;font-size:13px}.callout .btn{background:white;color:var(--red);box-shadow:none;white-space:nowrap}
+footer{background:#202329;color:#c4c7cb;padding:27px 0;font-size:11px}.footer-row{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.footer-row b{color:white;letter-spacing:.1em}
+@media(max-width:760px){.nav{height:auto;min-height:72px;padding:10px 0}nav{gap:12px}nav a:not(.nav-cta){display:none}.hero{padding:55px 0}.hero-grid{grid-template-columns:1fr;text-align:center}.hero p{margin:auto}.hero-actions{justify-content:center}.logo-stage img{width:210px}.cards{grid-template-columns:1fr}.callout{align-items:flex-start;flex-direction:column}.callout .btn{width:100%}}
+</style></head>
 <body>
-  <header class="hero">
-    <div class="wrap">
-      <div class="brand">
-        <img class="brand-logo" src="assets/logo-tespoint.png" alt="Logo Teknisi Ponsel Indonesia TESPOINT DPD Majalengka">
-        <div><div class="brand-sub">RUANG ASPIRASI ANGGOTA</div><div class="brand-name">DPD TESPOINT MAJALENGKA</div></div>
-      </div>
-      <div class="hero-copy">
-        <div class="eyebrow">Bersama membangun organisasi</div>
-        <h1>Kritik, Saran<br>&amp; Aspirasi</h1>
-        <p>Setiap suara memiliki arti. Sampaikan masukan, kendala, atau hal yang perlu dibenahi demi TESPOINT Majalengka yang lebih solid, terbuka, dan profesional.</p>
-      </div>
-    </div>
-  </header>
-
-  <main>
-    <div class="grid">
-      <section class="card form-card" aria-labelledby="form-title">
-        <h2 id="form-title">Sampaikan aspirasi Anda</h2>
-        <p class="intro">Formulir ini tidak meminta nama, nomor telepon, atau alamat email.</p>
-        <form id="aspiration-form">
-          <div class="two">
-            <div>
-              <label for="type">Jenis masukan</label>
-              <select id="type" name="type" required>
-                <option value="">Pilih jenis masukan</option>
-                <option>Kritik</option><option>Saran</option><option>Keluhan</option>
-                <option>Apresiasi</option><option>Lainnya</option>
-              </select>
-            </div>
-            <div>
-              <label for="region">Wilayah terkait</label>
-              <select id="region" name="region" required>
-                <option value="">Pilih wilayah</option>
-                <option>Tingkat DPD</option><option>Korwil 1</option><option>Korwil 2</option>
-                <option>Korwil 3</option><option>Korwil 4</option><option>Korwil 5</option>
-                <option>Lebih dari satu Korwil</option><option>Tidak terkait Korwil tertentu</option>
-              </select>
-            </div>
-          </div>
-          <label for="subject">Pokok persoalan <span style="font-weight:500;color:#718078">(opsional)</span></label>
-          <input id="subject" name="subject" maxlength="120" placeholder="Contoh: komunikasi dan koordinasi kegiatan">
-          <label for="message">Ceritakan masukan atau keluhan Anda</label>
-          <textarea id="message" name="message" maxlength="5000" required placeholder="Jelaskan situasi, kendala, dan hal yang menurut Anda perlu diperbaiki..."></textarea>
-          <div class="hint">Jangan cantumkan data pribadi atau informasi sensitif milik orang lain.</div>
-          <label for="suggestion">Saran penyelesaian <span style="font-weight:500;color:#718078">(opsional)</span></label>
-          <textarea id="suggestion" name="suggestion" maxlength="2000" style="min-height:90px" placeholder="Langkah perbaikan apa yang Anda harapkan?"></textarea>
-          <div class="consent">
-            <input id="good-faith" type="checkbox" required>
-            <label for="good-faith">Saya menyampaikan masukan ini dengan itikad baik untuk perbaikan organisasi.</label>
-          </div>
-          <button id="submit-button" type="submit">Kirim aspirasi</button>
-          <div id="status" class="status" role="status" aria-live="polite"></div>
-          <div class="notice"><strong>Status:</strong> halaman ini adalah antarmuka awal. Pengiriman belum diaktifkan karena alamat backend/database privat belum dipasang. Jangan gunakan untuk mengirim keluhan nyata sebelum integrasi dan pengujian keamanan selesai.</div>
-        </form>
-      </section>
-
-      <aside class="card side-card">
-        <h3>Bagaimana aspirasi ditangani?</h3>
-        <div class="step"><div class="number">1</div><div><b>Sampaikan dengan jelas</b><p>Pilih kategori dan wilayah, lalu jelaskan persoalan atau saran Anda.</p></div></div>
-        <div class="step"><div class="number">2</div><div><b>Ditelaah oleh Ketua DPD</b><p>Rancangan sistem diarahkan agar laporan hanya dapat diakses melalui akun Ketua DPD.</p></div></div>
-        <div class="step"><div class="number">3</div><div><b>Ditindaklanjuti bijaksana</b><p>Masukan digunakan untuk evaluasi dan mencari solusi tanpa membuka identitas pemberi masukan.</p></div></div>
-        <div class="privacy"><b>Komitmen menjaga privasi</b><p>Formulir tidak meminta identitas. Namun, anonimitas penuh juga bergantung pada konfigurasi server, log teknis, akses admin, dan kebijakan penyimpanan data.</p></div>
-      </aside>
-    </div>
-  </main>
-
-  <footer><strong>DPD TESPOINT MAJALENGKA</strong>BENAHI INTERNAL · KUATKAN PERSAUDARAAN · BANGUN KEMAJUAN<br>BERSAMA KITA BISA!</footer>
-
-  <script>
-    /*
-      LANGKAH INTEGRASI:
-      1. Deploy backend privat (misalnya Supabase Edge Function).
-      2. Isi URL endpoint di bawah setelah backend dan aturan akses siap.
-      3. Jangan menaruh service-role key, password, atau secret di file frontend/GitHub.
-      Saat ini endpoint sengaja kosong agar formulir tidak berpura-pura mengirim laporan.
-    */
-    const SUBMISSION_ENDPOINT = "";
-
-    const form = document.getElementById("aspiration-form");
-    const statusBox = document.getElementById("status");
-    const submitButton = document.getElementById("submit-button");
-
-    form.addEventListener("submit", async (event) => {
-      event.preventDefault();
-      statusBox.className = "status";
-      statusBox.textContent = "";
-
-      if (!SUBMISSION_ENDPOINT) {
-        statusBox.className = "status error";
-        statusBox.textContent = "Pengiriman belum aktif. Pengelola perlu menghubungkan halaman ini ke backend privat dan menguji kerahasiaan data sebelum formulir digunakan.";
-        return;
-      }
-
-      const payload = {
-        type: document.getElementById("type").value,
-        region: document.getElementById("region").value,
-        subject: document.getElementById("subject").value.trim(),
-        message: document.getElementById("message").value.trim(),
-        suggestion: document.getElementById("suggestion").value.trim()
-      };
-
-      submitButton.disabled = true;
-      submitButton.textContent = "Mengirim...";
-      try {
-        const response = await fetch(SUBMISSION_ENDPOINT, {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify(payload)
-        });
-        if (!response.ok) throw new Error("Pengiriman gagal");
-        form.reset();
-        statusBox.className = "status success";
-        statusBox.textContent = "Aspirasi berhasil dikirim. Terima kasih telah membantu perbaikan organisasi.";
-      } catch (_) {
-        statusBox.className = "status error";
-        statusBox.textContent = "Aspirasi belum berhasil dikirim. Silakan coba kembali nanti.";
-      } finally {
-        submitButton.disabled = false;
-        submitButton.textContent = "Kirim aspirasi";
-      }
-    });
-  </script>
-</body>
-</html>
+<header><div class="container nav">
+<a class="brand" href="index.html"><img class="logo" src="assets/logo-tespoint.png" alt="Logo TESPOINT"><span><b>TESPOINT MAJALENGKA</b><small>DPD TEKNISI PONSEL INDONESIA</small></span></a>
+<nav><a href="#tentang">Tentang</a><a href="#komitmen">Komitmen</a><a class="nav-cta" href="kritik.html">Sampaikan Aspirasi</a></nav>
+</div></header>
+<section class="hero"><div class="container hero-grid">
+<div><div class="kicker">Portal aspirasi anggota</div><h1>Satu Suara.<br><span style="color:#ff5b62">Satu Tujuan.</span><br>Kemajuan Bersama.</h1>
+<p>Selamat datang di Ruang Aspirasi DPD TESPOINT Majalengka. Tempat bagi seluruh anggota untuk menyampaikan kritik, saran, dan keluhan demi organisasi yang lebih terbuka, solid, dan profesional.</p>
+<div class="hero-actions"><a class="btn" href="kritik.html">Kirim Kritik &amp; Saran&nbsp; →</a><a class="btn secondary" href="#tentang">Kenali Tujuan Kami</a></div></div>
+<div class="logo-stage"><img src="assets/logo-tespoint.png" alt="Lambang Teknisi Ponsel Indonesia TESPOINT DPD Majalengka"></div>
+</div></section>
+<section class="values" id="tentang"><div class="container">
+<div class="section-head"><span>RUANG BERSAMA</span><h2>Membangun dari Dalam, Melangkah Lebih Jauh</h2><p>Kemajuan organisasi dimulai dari keberanian untuk mendengar, mengevaluasi, dan memperbaiki hal-hal yang perlu dibenahi.</p></div>
+<div class="cards" id="komitmen">
+<article class="card"><div class="icon">01</div><h3>Terbuka terhadap masukan</h3><p>Setiap anggota berhak menyampaikan pandangan, kritik, saran, maupun keluhan dengan itikad baik.</p></article>
+<article class="card"><div class="icon">02</div><h3>Fokus mencari solusi</h3><p>Masukan digunakan sebagai bahan evaluasi untuk memperbaiki komunikasi, koordinasi, dan kebersamaan.</p></article>
+<article class="card"><div class="icon">03</div><h3>Menjaga kepercayaan</h3><p>Pengelolaan aspirasi harus memperhatikan privasi anggota dan dibatasi kepada pihak yang berwenang.</p></article>
+</div></div></section>
+<section class="container"><div class="callout"><div><h2>Ada hal yang perlu disampaikan?</h2><p>Suara Anda berarti untuk TESPOINT Majalengka. Mari benahi bersama.</p></div><a class="btn" href="kritik.html">Buka Halaman Aspirasi →</a></div></section>
+<footer><div class="container footer-row"><b>DPD TESPOINT MAJALENGKA</b><span>BENAHI INTERNAL · KUATKAN PERSAUDARAAN · BANGUN KEMAJUAN</span><span>BERSAMA KITA BISA!</span></div></footer>
+</body></html>
